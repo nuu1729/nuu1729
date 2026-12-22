@@ -2,9 +2,9 @@
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-    .fg { fill: #1f2328; }
-    .muted { fill: #59636e; }
-    .accent { fill: #d1590f; }
+    .fg { fill: #2d333b; }
+    .muted { fill: #6e7781; }
+    .accent { fill: #9a6a43; }
   </style>
 
   <!-- name -->
