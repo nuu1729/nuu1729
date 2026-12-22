@@ -25,7 +25,7 @@ Daily notes, literature review, thesis outline and implementation design are kep
       <br><sub>Swift · SwiftUI · Python</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nuu1729.github.io/2026-adl-plane-sim/"><img src="assets/projects/lift-lab.svg" alt="Lift Lab" width="100%"></a>
+      <a href="https://nuu1729.github.io/2026-adl-plane-sim/"><img src="assets/projects/lift-lab.png" alt="Lift Lab" width="100%"></a>
       <br><a href="https://github.com/nuu1729/2026-adl-plane-sim"><b>Lift Lab</b></a>
       <br>Rubber-powered plane design and FDM printing, with a 3D lift simulator: panel method, lifting-line theory and 3-DOF flight. <a href="https://nuu1729.github.io/2026-adl-plane-sim/">Demo</a> · <a href="https://nuu1729.github.io/2026-adl-plane-sim/glider.html">Glider simulator</a>
       <br><sub>Python · JavaScript · HTML</sub>
@@ -45,8 +45,31 @@ Earlier: [english-swipe-quiz](https://github.com/nuu1729/english-swipe-quiz), a 
 
 I'm the student representative of the [MikanBako Project](https://mikanbako.opu-rac.jp/). Led by Okayama Prefectural University RAC with local residents and the Rotary Club, we hold a monthly event at Higashi-Soja Station: cleaning, handing out drinks and talking with people, to make the station a nicer place and connect the community. ([Instagram](https://www.instagram.com/mikanbako.project/))
 
-### Stack
+### Tech Stack
 
-TypeScript · Python · Swift — React · Next.js · SwiftUI · Flask · Three.js — Cloudflare · AWS · Docker · MySQL · PostgreSQL — Claude API · Recall.ai · Deepgram · Notion
+#### Languages
+[![My Skills](https://skillicons.dev/icons?i=ts,js,py,swift,c,cs,cpp,go,java,php,html&theme=dark)](https://skillicons.dev)
+
+#### Frameworks & Runtime
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,nodejs,flask,threejs&theme=dark)](https://skillicons.dev)
+
+![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Live Activity](https://img.shields.io/badge/Live_Activity_%2F_Dynamic_Island-000000?style=for-the-badge&logo=apple&logoColor=white)
+
+#### Infrastructure & Tools
+[![My Skills](https://skillicons.dev/icons?i=aws,cloudflare,docker,linux,arduino,postgres,mysql,github,vscode,git&theme=dark)](https://skillicons.dev)
+
+#### Data Science
+[![My Skills](https://skillicons.dev/icons?i=anaconda&theme=dark)](https://skillicons.dev)
+
+#### AI / ML
+![Claude API](https://img.shields.io/badge/Claude_API-D4722A?style=for-the-badge&logo=anthropic&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logoColor=white)
+![Recall.ai](https://img.shields.io/badge/Recall.ai-4F46E5?style=for-the-badge&logoColor=white)
+![Deepgram](https://img.shields.io/badge/Deepgram-13EF93?style=for-the-badge&logoColor=black)
+
+#### Communication & Others
+[![My Skills](https://skillicons.dev/icons?i=discord,notion&theme=dark)](https://skillicons.dev)
+![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
 
 <sub>Away from the keyboard: running, hiking, strategy games and RPGs.</sub>
